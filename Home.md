@@ -4,16 +4,6 @@
 
 CyberSathi is a proposed bilingual (English/Hindi), voice-first companion for people in India who have experienced cyber fraud. It is designed to turn a spoken or typed account into a reviewable incident record, guide the user toward the appropriate official channel, preserve a trackable case, and support privacy-aware community warnings with explicit consent.
 
-| Field | Value |
-|---|---|
-| Course | CS002 Community Service |
-| Institution | K.R. Mangalam University, Gurugram |
-| Programme | B.Tech (CSE Core), Semester III |
-| Report template | CS002 Community Service Project Report (December 2026 template) |
-| Application repository | https://github.com/gaurav137r/Cyber_Sathi |
-| Wiki repository | https://github.com/gaurav137r/Cyber_Sathi.wiki |
-| Tagline (spec) | Your Voice Against Scams |
-| Current product form | React/Vite visual prototype + NestJS backend scaffold |
 
 **STATUS: In Progress** — the mobile journey is a front-end prototype; the API is a local infrastructure bootstrap (cases, health, smoke jobs/storage). Official portal submission, real speech-to-text, phone OTP, field testing, and measured SDG impact are **not** implemented or validated.
 
@@ -41,9 +31,9 @@ Cyber fraud victims in India often do not know where to report, struggle with co
 
 **What does not exist yet:** real microphone/STT, native permissions, government portal APIs, JWT phone auth, production deployment evidence, community-partner field testing, or quantified SDG impact.
 
-`TODO: Replace this abstract with the 150–250 word CS002 report abstract once team names, partner, and evaluation results exist.`
+`TODO: Replace this draft summary with a final project abstract once evaluation results exist.`
 
-**Keywords (draft for the report):** Community Service, CS002, Cyber Fraud Reporting, Voice Assistant, NCRP, React Prototype
+**Keywords:** Cyber Fraud Reporting, Voice Assistant, NCRP, React Prototype
 
 `TODO: Confirm 4–6 keywords with the project team.`
 
@@ -109,4 +99,4 @@ See the maintained diagrams and implementation boundaries in [System Architectur
 
 - Prototype screens that show names, amounts, tracking numbers, or community counts are **demo UI constants**, not field-test results.
 - Government portal URLs and workflows in the design spec are **illustrative** and must be verified against live portals before production.
-- No CS002 partner, hour log, screenshot evidence pack, or impact metric is recorded unless a source document or repository artefact exists.
+- No field-validation evidence pack or impact metric is recorded unless a source document or repository artefact exists.

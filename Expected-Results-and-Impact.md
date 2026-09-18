@@ -14,9 +14,9 @@ The statements in this page are projections from the product intent, not demonst
 
 CyberSathi is intended to make cyber-fraud reporting easier for people who struggle with complex portals, typing, language barriers, evidence collection, or post-filing follow-up. It may also support safer community awareness through redacted scam patterns.
 
-## Expected organisational benefit
+## Expected operational benefit
 
-The project can provide a structured, auditable workflow for a community partner or support organisation. It is not an official replacement for NCRP, banks, cyber cells, or the RBI Ombudsman process.
+The project can provide a structured, auditable workflow for users and support teams. It is not an official replacement for NCRP, banks, cyber cells, or the RBI Ombudsman process.
 
 ## Measurable outcomes
 

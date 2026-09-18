@@ -64,7 +64,7 @@ Do not invent extra roles.
 
 ## Constraints
 
-- **Academic:** CS002 1-credit semester plan; 30 hours structured engagement; working artefact; data ethics (template §9.4 / SOP 6.3).
+- **Validation:** User research, consent, and field validation evidence are required before making real-world performance claims.
 - **Legal / portal:** no real government portal auto-submit without approved integration (README + Prompt 0).
 - **Privacy:** name, personal phone, exact address, financial account numbers must never appear in public/social content.
 - **Handles:** authority social tags only from a human-verified registry; LLM must not invent handles.

@@ -1,6 +1,6 @@
 # Project Timeline
 
-The following is a planning view for the September-December semester window. It is not evidence that each activity has already occurred. Replace statuses with dated records when the team confirms them.
+The following is a planning view for September through December. It is not evidence that each activity has already occurred. Replace statuses with dated records when the team confirms them.
 
 ## Monthly plan
 
@@ -15,7 +15,7 @@ The following is a planning view for the September-December semester window. It 
 
 ```mermaid
 gantt
-    title CyberSathi semester planning window
+    title CyberSathi project planning window
     dateFormat  YYYY-MM-DD
     axisFormat  %b
     section Foundation
@@ -28,4 +28,4 @@ gantt
     Evaluation and documentation     :close, 2026-12-01, 31d
 ```
 
-`[DATA REQUIRED]` Replace the planning dates if the approved academic calendar uses a different year or schedule. Record milestone evidence in [Project Status](Project-Status) and [Testing & Evaluation](Testing-and-Evaluation).
+`[DATA REQUIRED]` Replace the planning dates if the project uses a different year or schedule. Record milestone evidence in [Project Status](Project-Status) and [Testing & Evaluation](Testing-and-Evaluation).

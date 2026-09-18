@@ -1,6 +1,6 @@
-# Objectives
+# Project Objectives
 
-CS002 report Chapter 4. Objectives below are taken from the stated product intent. They are **design objectives**, not measured results.
+The objectives below are taken from the stated product intent. They are **design objectives**, not measured results.
 
 ---
 
@@ -11,4 +11,4 @@ CS002 report Chapter 4. Objectives below are taken from the stated product inten
 5. **Track** the case (status, tracking number when the user or a future integration records it) and support escalation for pending bank refunds.
 6. **Publish** anonymized scam patterns only after PII redaction and per-destination consent (in-app Defend first; X, Reddit, Instagram, Facebook in later backend stages).
 
-`TODO: Reword to 3–5 measurable CS002 objectives (e.g. accuracy thresholds) once evaluation protocol exists. No ≥85% accuracy claim is in the sources.`
+`TODO: Reword these as measurable objectives once the evaluation protocol exists. Do not add accuracy thresholds without supporting evidence.`

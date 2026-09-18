@@ -31,7 +31,7 @@ This page separates what is implemented in the repository from what is specified
 
 ## Evidence still required
 
-- `[DATA REQUIRED]` CS002 partner, locality, and permitted testing setting.
-- `[DATA REQUIRED]` team members, supervisor, and Projexa Team ID.
+- `[DATA REQUIRED]` User research setting, locality, and permitted testing conditions.
+- `[DATA REQUIRED]` Project maintainers and technical reviewers, if applicable.
 - `[DATA REQUIRED]` approved SDG selection and closure measurements.
 - `[DATA REQUIRED]` field-testing logs, consent records, and screenshots or recordings.

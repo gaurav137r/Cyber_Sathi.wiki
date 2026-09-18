@@ -45,10 +45,10 @@ See [Problem Statement](Problem-Statement). In short: victims do not know where 
 
 - People checking whether a call, SMS, website, or payment request is suspicious.
 - Communities sharing local scam warnings.
-- Cybercrime support organizations.
+- People and services involved in cyber-fraud support.
 - Banks, cyber cells, and complaint-resolution teams **if** proper integrations become available.
 
-`TODO: Name the CS002 community partner (school / NGO / RWA / other) once identified per SOP Month 1.`
+`TODO: Record the intended user research setting if field validation is conducted.`
 
 ---
 
@@ -109,16 +109,11 @@ Easier, language-accessible reporting; fewer wrong-portal filings if classificat
 
 ---
 
-## Academic metadata (CS002 cover page)
-
-The CS002 template requires project title, Projexa Team Id, student names/rolls/section, supervisor name and designation.
+## Project metadata
 
 | Field | Status |
 |---|---|
-| Project title | CyberSathi (working product name) |
-| Projexa Team Id | `TODO: Information required` |
-| Students (name, roll, section) | `TODO: Information required` |
-| Internal supervisor | `TODO: Information required` |
-| Declaration / certificates | `TODO: Information required` — do not reuse the template’s sample “SMART CCTV” names |
-
-Do not treat the sample certificate names in `Final Report.docx` (Bhavya Gauri, Harsh Yadav, Hridyesh) as this project’s team. Those names belong to the unused template example.
+| Project name | CyberSathi |
+| Project type | Voice-first cyber-fraud reporting companion |
+| Maintainer or team | `[DATA REQUIRED]` |
+| Public release status | Prototype and local backend scaffold |

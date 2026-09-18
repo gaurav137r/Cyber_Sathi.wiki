@@ -1,6 +1,6 @@
 # System Architecture
 
-CS002 report §6.1. Components below exist in code or are explicitly planned in the roadmap/prompts. `TODO: Add final architecture diagram` (export or screenshot) for the printed report.
+Components below exist in code or are explicitly planned in the project roadmap. `TODO: Add a final architecture diagram` when the client and service boundaries are integrated.
 
 ---
 

@@ -1,6 +1,6 @@
 # Problem Statement
 
-CS002 report Chapter 2. Sources: project context; design spec §1 and §7. No fabricated statistics.
+Sources: project context and design specification. No fabricated statistics.
 
 ---
 
@@ -24,7 +24,7 @@ From the project context (qualitative; not measured in this repo):
 
 No incidence rates, rupee-loss totals, or national crime statistics are cited here because none are present in the project sources.
 
-`TODO: Attach cited, dated official statistics if the team uses them in the CS002 proposal (source + year required).`
+`TODO: Attach cited, dated official statistics if the project later uses them (source and year required).`
 
 ---
 
@@ -32,7 +32,7 @@ No incidence rates, rupee-loss totals, or national crime statistics are cited he
 
 Indian citizens experiencing UPI, card, wallet, banking, phishing, SMS, job, impersonation, or social-media scams; users with limited technical knowledge; Hindi/English speakers who struggle with government websites; older or less digitally confident users.
 
-`TODO: Identify the specific CS002 community partner and locality (SOP Month 1 / report §9.1).`
+`TODO: Record the user research setting and locality if field validation is conducted.`
 
 ---
 

@@ -12,7 +12,7 @@ CyberSathi handles potentially sensitive fraud narratives and financial informat
 | Model hallucination | Incorrect advice or fabricated handles | Fixed routing rules, human review, verified authority registry | Planned |
 | Operational outage | User cannot complete a time-sensitive action | Clear fallback to official channels and health monitoring | Partially scaffolded |
 | Unmoderated community posts | Harmful or false warnings | Moderation and curation before publication | Planned |
-| Informed-consent failure | Ethical or academic non-compliance | Consent, anonymization, partner approval, evidence log | Field process pending |
+| Informed-consent failure | Ethical or compliance risk | Consent, anonymization, user-research approval, evidence log | Field process pending |
 
 ## Non-negotiable behavior
 
@@ -20,6 +20,6 @@ CyberSathi handles potentially sensitive fraud narratives and financial informat
 - Never silently submit an unreviewed or uncertain report.
 - Never publish raw case data.
 - Do not present demo values as real outcomes.
-- Keep official investigation and recovery responsibility with the relevant authorities and institutions.
+- Keep official investigation and recovery responsibility with the relevant authorities and service providers.
 
 `[DATA REQUIRED]` Add the approved threat model, privacy review, incident response owner, and data-processing approvals before production use.

@@ -1,6 +1,6 @@
-# Literature Review / Existing Solutions
+# Existing Solutions and Technical Context
 
-CS002 report Chapter 5. Month 1 asks for a short review of existing approaches. Only channels named in project sources are listed. No papers, DOIs, or third-party apps are invented.
+This page records the existing official channels and technical context relevant to CyberSathi. No papers, DOIs, or third-party apps are invented.
 
 ---
 
@@ -11,13 +11,13 @@ CS002 report Chapter 5. Month 1 asks for a short review of existing approaches. 
 | National Cyber Crime Reporting Portal (NCRP) / cybercrime.gov.in | Official complaint filing (financial-fraud module and general flows) | Forms are hard to complete; CyberSathi is specified to extract fields, explain routing, and preview auto-fill — **not** to replace NCRP |
 | 1930 helpline | Phone helpline for financial recovery in relevant cases | Users may not know to call; spec requires surfacing 1930 when funds moved recently |
 | RBI Banking Ombudsman | Escalation when bank refund/chargeback is delayed after fraud is filed | Separate from first-file NCRP; specified as a later guided destination reusing the same case object |
-| Bank / app in-app fraud reporting | Institution-specific (not detailed in sources) | `TODO: Document only after a sourced comparison` |
+| Bank / app in-app fraud reporting | Provider-specific (not detailed in sources) | `TODO: Document only after a sourced comparison` |
 
 ---
 
-## Academic / product literature
+## Research and product references
 
-`TODO: Add 3–5 cited papers, articles, or comparable apps (name, approach, gap) for the CS002 comparative table. None are present in the current source documents.`
+`TODO: Add 3–5 cited papers, articles, or comparable apps after the sources have been selected and verified.`
 
 Do not copy the template’s water/IoT examples.
 

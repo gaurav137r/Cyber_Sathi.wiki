@@ -6,9 +6,9 @@ Field testing is not yet evidenced in the current repository.
 
 | Item | Status |
 |---|---|
-| Community partner and locality | `[DATA REQUIRED]` |
+| User research setting and locality | `[DATA REQUIRED]` |
 | Permitted setting | `[DATA REQUIRED]` |
-| Structured engagement hours | `[DATA REQUIRED]` (CS002 template requires 30 hours) |
+| Structured engagement hours | `[DATA REQUIRED]` |
 | Participants and consent method | `[DATA REQUIRED]` |
 | Requirements validated | `[DATA REQUIRED]` |
 | Feedback and resulting changes | `[DATA REQUIRED]` |

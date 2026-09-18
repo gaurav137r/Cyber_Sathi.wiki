@@ -26,7 +26,7 @@ The API reports `503` when PostgreSQL, Redis, or MinIO is unavailable and identi
 
 ## Why are some pages marked `[TODO]` or `[DATA REQUIRED]`?
 
-Those markers identify information that the current repository does not establish, such as the community partner, field-test evidence, approved SDGs, and measured outcomes. They prevent the wiki from presenting assumptions as facts.
+Those markers identify information that the current repository does not establish, such as field-test evidence, approved SDGs, and measured outcomes. They prevent the wiki from presenting assumptions as facts.
 
 ## How should a missing official URL be handled?
 
