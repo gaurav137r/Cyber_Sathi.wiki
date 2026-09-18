@@ -1,8 +1,8 @@
 # CyberSathi
 
-**Your Voice Against Scams** — *Speak, we are listening.*
+**Your Voice Against Scams**
 
-CyberSathi is a bilingual (English/Hindi), voice-first companion for people in India who have experienced cyber fraud. A user explains what happened by voice or text; the product is designed to guide them through understanding the incident, collecting evidence, filing with the correct official channel, tracking the complaint, and — only with explicit consent — sharing an anonymized scam pattern with the community.
+CyberSathi is a proposed bilingual (English/Hindi), voice-first companion for people in India who have experienced cyber fraud. It is designed to turn a spoken or typed account into a reviewable incident record, guide the user toward the appropriate official channel, preserve a trackable case, and support privacy-aware community warnings with explicit consent.
 
 | Field | Value |
 |---|---|
@@ -19,24 +19,17 @@ CyberSathi is a bilingual (English/Hindi), voice-first companion for people in I
 
 ---
 
-## CS002 context
+## Read the wiki
 
-This wiki is the project's technical knowledge base for developers, faculty reviewers, and contributors. Academic chapter coverage required by the CS002 report template is mapped here; missing academic evidence is marked `TODO`, not filled with invented results.
-
-| Report chapter | Wiki page |
+| Need | Page |
 |---|---|
-| Abstract | [this page](Home) |
-| Ch. 1 Introduction & Background | [Project Overview](Project-Overview) |
-| Ch. 2 Problem Statement | [Problem Statement](Problem-Statement) |
-| Ch. 3 SDG Mapping | [SDG Mapping](SDG-Mapping) |
-| Ch. 4 Objectives | [Objectives](Objectives) |
-| Ch. 5 Literature / existing solutions | [Literature Review](Literature-Review) |
-| Ch. 6 Methodology | [System Architecture](System-Architecture), [Technology Stack](Technology-Stack), [Development Process](Development-Process) |
-| Ch. 7 Implementation | [Implementation](Implementation), [Backend](Backend), [Mobile Application](Mobile-Application) |
-| Ch. 8 Results & SDG impact | [Testing & Evaluation](Testing-and-Evaluation) |
-| Ch. 9 Field testing proof | [Field Testing](Field-Testing) |
-| Ch. 10 Conclusion & future scope | [Future Scope](Future-Scope) |
-| References | [References](References) |
+| Understand the project | [Project Overview](Project-Overview) |
+| Understand the community problem | [Problem Statement & Community Context](Problem-Statement) |
+| See requirements and goals | [Requirements](Requirements) and [Objectives](Objectives) |
+| Understand the technical design | [System Architecture](System-Architecture) |
+| Follow the intended user journey | [Prototype & Project Flow](Prototype-and-Project-Flow) |
+| Review evidence and limitations | [Project Status](Project-Status) and [Testing & Evaluation](Testing-and-Evaluation) |
+| Find project references | [Data & Resources](Data-and-Resources) |
 
 ---
 
@@ -56,7 +49,7 @@ Cyber fraud victims in India often do not know where to report, struggle with co
 
 ---
 
-## Problem (short)
+## Problem in one paragraph
 
 Victims of UPI, card, wallet, phishing, SMS, job, impersonation, and social-media scams face opaque reporting paths and forms that are hard to complete, especially under time pressure and for users who prefer speaking Hindi or English over typing.
 
@@ -79,7 +72,7 @@ Planned agents: ASR/TTS, classification, evidence extraction,
 report compiler, guided filing, PII redaction, social publish
 ```
 
-`TODO: Add final architecture diagram`
+See the maintained diagrams and implementation boundaries in [System Architecture](System-Architecture).
 
 ---
 
@@ -109,63 +102,6 @@ report compiler, guided filing, PII redaction, social publish
 | Mobile runtime | React Native + Expo | Planned |
 
 ---
-
-## Wiki navigation
-
-```text
-Home
-├── Project Overview
-├── Problem Statement
-├── SDG Mapping
-├── Objectives
-├── Requirements
-├── Literature Review
-├── System Architecture
-├── Technology Stack
-├── Development Process
-├── Getting Started
-├── Project Structure
-├── Implementation
-├── Backend
-├── Mobile Application
-├── Database
-├── API Reference
-├── Authentication & Security
-├── Testing & Evaluation
-├── Deployment
-├── CS002 Documentation
-├── Field Testing
-├── Troubleshooting
-├── Future Scope
-├── References
-└── Documentation TODOs
-```
-
-- [Project Overview](Project-Overview)
-- [Problem Statement](Problem-Statement)
-- [SDG Mapping](SDG-Mapping)
-- [Objectives](Objectives)
-- [Requirements](Requirements)
-- [Literature Review](Literature-Review)
-- [System Architecture](System-Architecture)
-- [Technology Stack](Technology-Stack)
-- [Development Process](Development-Process)
-- [Getting Started](Getting-Started)
-- [Project Structure](Project-Structure)
-- [Implementation](Implementation)
-- [Backend](Backend)
-- [Mobile Application](Mobile-Application)
-- [Database](Database)
-- [API Reference](API-Reference)
-- [Authentication & Security](Authentication-and-Security)
-- [Testing & Evaluation](Testing-and-Evaluation)
-- [Deployment](Deployment)
-- [CS002 Documentation](CS002-Documentation)
-- [Field Testing](Field-Testing)
-- [Troubleshooting](Troubleshooting)
-- [Future Scope](Future-Scope)
-- [References](References)
-- [Documentation TODOs](Documentation-TODOs)
 
 ---
 
