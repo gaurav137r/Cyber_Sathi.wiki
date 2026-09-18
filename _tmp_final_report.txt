@@ -1,0 +1,169 @@
+Community Service Project Report
+(CS002)
+[ PROJECT TITLE ]
+Projexa Team Id-
+Submitted in partial fulfilment of the requirement of the degree of
+BACHELOR OF TECHNOLOGY (CSE Core)
+Semester-III
+to
+K.R Mangalam University
+by
+Student Name (Roll)Section-A/B
+Student Name (Roll)Section-A/B
+Under the supervision of
+Supervisor Name
+<Internal Mentor>
+Designation
+Department of Computer Science and Engineering
+School of Engineering and Technology
+K.R Mangalam University, Gurugram- 122001, India
+December  2026
+DECLARATION
+I hereby declare that this project report is my original work and has not been submitted elsewhere. The information presented here is true and correct to the best of my knowledge.
+(Signature)Student Name(s) & Roll No.(s):
+1. ___________________________________
+2. ___________________________________
+3. ___________________________________
+4. ___________________________________
+5. ___________________________________
+Date:
+CERTIFICATE
+This is to certify that the Project  entitled, “SMART CCTV” submitted by “Bhavya Gauri(19CSU066), Harsh Yadav(19CSU) and Hridyesh(19CSU)” to K.R Mangalam University, Gurugram, India, is a record of bonafide project work carried out by them under my supervision and guidance and is worthy of consideration for the partial fulfilment of the degree of Bachelor of Technology in Computer Science and Engineering of the University.
+<Signature of Internal supervisor><Name and designation of supervisor>
+Date:
+Project Completion Certificate from organisation
+INDEX
+S No
+Content
+Page No
+Abstract
+Chapter-1: Introduction & Background
+Chapter-2: Problem Statement
+Chapter-3: SDG Mapping & Justification
+Chapter-4: Objectives
+Chapter-5: Literature Review / Existing Solutions (if any)
+Chapter-6: Methodology (Architecture, Tech Stack, Development Process)
+Chapter-7: Implementation (including screenshots of project)
+Chapter-8: Results, Evaluation & SDG Impact
+Chapter-9: Field Testing Proof (Photos / Screenshots / Geo-tags)
+Chapter-10: Conclusion & Future Scope
+References
+ABSTRACT
+[ 150–250 words. State the real community problem, who is affected, the technical solution built (app/AI model/IoT system/dashboard), the tech stack used, how it was field/user-tested, the key result, and the UN SDG(s) it advances. Avoid restating the whole report — this is a summary a reader sees first. ]
+KEYWORDS: [ 4–6 keywords, e.g., Community Service, IoT, SDG6, Water Conservation, Flask ]
+Chapter 1
+Introduction & Background
+1.1 Background of the Problem
+[ Describe the real-world context: who is affected (school, NGO, farmer group, shopkeeper, civic body, campus stakeholder, etc.), why the problem matters today, and any relevant data/statistics that establish it's a genuine, present-day issue — not a textbook scenario. ]
+1.2 Community / Stakeholder Context
+[ Introduce the community partner: who they are, what they do, and how you identified this problem through interaction with them (per SOP Month-1 requirement-gathering). ]
+1.3 Why a Technical Solution
+[ Briefly justify why a software/AI/IoT solution is an appropriate response to this problem, and what existing (manual or informal) approaches currently fall short. ]
+Chapter 2
+Problem Statement
+[ State, in one focused paragraph, the specific, present-day problem faced by an identifiable community/institution/user group, and what a working solution needs to achieve. This should map directly to the 'Real-Time Problem Focus' column students identify at proposal stage. ]
+Chapter 3
+SDG Mapping & Justification
+Every CS002 project must be explicitly mapped to at least one UN Sustainable Development Goal (SDG) at proposal stage, with impact against that goal reported at closure (see Chapter 9).
+Mapped SDG(s)
+Justification — how this project advances the goal
+[ e.g., SDG 6 – Clean Water and Sanitation ]
+[ Explain the specific link between the solution and the SDG target ]
+[ Additional SDG, if any ]
+[ Justification ]
+Chapter 4
+Objectives
+[ List 3–5 clear, measurable objectives the technical solution is designed to achieve. Frame each as an action the system performs, e.g., 'Detect X and alert Y', 'Classify Z with ≥85% accuracy', 'Enable users to...'  ]
+1. [ Objective one ]
+2. [ Objective two ]
+3. [ Objective three ]
+Chapter 5
+Literature Review / Existing Solutions (if any)
+[ Briefly review 3–5 existing approaches, apps, papers, or products that address similar problems (Month-1 'literature review' requirement). Keep this proportionate to a 1-credit, 1-semester project — a short comparative table works well. ]
+Existing Solution / Reference
+Approach Used
+Limitation / Gap Your Project Addresses
+[ Name/citation ]
+[ Brief approach ]
+[ Gap ]
+[ Name/citation ]
+[ Brief approach ]
+[ Gap ]
+Chapter 6
+Methodology
+6.1 System Architecture / Flow Diagram
+[ Insert a diagram showing how modules/components interact (e.g., sensor → backend → dashboard, or user → app → model → output). Every project needs at least one architecture or flow diagram here. ]
+6.2 Tools, Technology Stack & Environment
+Category
+Tool / Technology Used
+Purpose
+Programming Language
+[ e.g., Python ]
+[ Purpose ]
+Framework / Library
+[ e.g., Flask, TensorFlow ]
+[ Purpose ]
+Database
+[ e.g., SQLite, Firebase ]
+[ Purpose ]
+Hardware (if IoT)
+[ e.g., ESP32, sensors ]
+[ Purpose ]
+Version Control
+[ GitHub repo link ]
+Source control & collaboration
+6.3 Development Process (mapped to the semester plan)
+Phase
+Weeks
+Key Activities Completed
+Month 1 – Requirement Analysis & Planning
+1–3
+[ problem validation, SDG mapping, architecture, proposal approval ]
+Month 2 – Design & Development
+4–7
+[ system design, core development, unit testing ]
+Month 3 – Implementation, Integration & Testing
+8–12
+[ integration, functional testing, field/user testing ]
+Month 4 – Deployment, Documentation & Evaluation
+12–16
+[ deployment, report, demo, partner sign-off ]
+Chapter 7
+Implementation (including screenshots of project)
+[ Add algorithms & code snippets . Also Explain how the solution was built: key modules, algorithms, code snippets, or design diagrams. Discuss any challenges faced during implementation and how they were resolved. ]
+Chapter 8
+Results, Evaluation & SDG Impact
+8.1 Working Demonstration
+[ Include screenshots/output of the deployed app, trained model, dashboard, or IoT prototype in action. ]
+8.2 Evaluation Metrics
+[ Report the appropriate metric(s) for your solution type — model accuracy, response time, uptime, usability score, before/after comparison, etc. ]
+8.3 SDG Impact — Quantified
+Mapped SDG
+Baseline (Before)
+Outcome (After)
+Measured Impact
+[ SDG ]
+[ Before state ]
+[ After state ]
+[ Quantified change ]
+Report honestly, including where results fell short of the original goal, per the SOP's ethical & social-impact outcomes.
+Chapter 9
+Field Testing Proof (Photos / Screenshots / Geo-tags)
+9.1 Community Partner Details
+[ Name, type (school/NGO/farmer group/shop/RWA/panchayat/anganwadi/etc.), and location of the partner, and the permitted setting used (per SOP Section 6.2). ]
+9.2 Engagement Summary
+Total structured engagement hours logged: _______ (minimum 30 hours required, logged weekly across development and field/user testing).
+9.3 Requirement Validation & User Testing
+[ Describe how the community partner/users were involved in validating requirements and testing the solution — what they were shown, what feedback they gave, and how it shaped the build. ]
+9.4 Data Ethics & Consent
+[ Confirm no personally identifiable or health data was collected without informed consent, and that any test data/images/survey responses were anonymised before inclusion in this report or the repository, per SOP Section 6.3. ]
+9.5 Photo / Screenshot / Geo-tag Evidence
+[ Insert geo-tagged photos, screen recordings, or screenshots evidencing real-world/field/user testing with the community partner. ]
+Chapter 10
+Conclusion & Future Scope
+10.1 Conclusion
+[ Summarize the problem, the solution delivered, and the real-world outcome achieved with the community partner. ]
+10.2 Future Scope
+[ Describe how the solution could be scaled, improved, or extended beyond this 1-semester cycle. ]
+REFERENCES
+[ List all papers, articles, datasets, and tools cited, in a consistent citation style (e.g., APA/IEEE). ]
