@@ -22,11 +22,11 @@ Derived from the problem statement, design spec, backend constraints, and README
 | FR-12 | Resolution support (money recovered? RBI Ombudsman / public post) | **Specified**; screen **not** in current `Screen` union |
 | FR-13 | Defend community feed of anonymized alerts | **Simulated** list |
 | FR-14 | Consent-gated share sheet (Defend, X, Reddit, Instagram, Facebook) | **Specified**; share sheet **not** implemented in prototype |
-| FR-15 | Persist cases via API with valid status transitions and audit entries | **Implemented** (stub user) |
+| FR-15 | Persist cases via API with valid status transitions and audit entries | **Implemented** (Supabase-authenticated) |
 | FR-16 | Health check of Postgres, Redis, MinIO | **Implemented** |
-| FR-17 | Phone OTP authentication and JWT | **Planned** (backend Prompt 4) |
+| FR-17 | Phone OTP authentication and JWT | **Implemented** (Supabase Auth) |
 | FR-18 | Real ASR/TTS (Bhashini first) | **Planned** (Prompt 5) |
-| FR-19 | LLM classification + report compiler | **Planned** (Prompt 6) |
+| FR-19 | LLM classification + report compiler | **Implemented** (classify + compile-report endpoints) |
 | FR-20 | Evidence upload + OCR + entity resolution | **Planned** (Prompt 7); schema fields exist |
 | FR-21 | Guided filing preview + confirm-filing + tracking-number patch | **Planned** (Prompt 8) |
 | FR-22 | Redaction gate + social drafts + curated `authority_handles` | **Planned** (Prompt 9) |
@@ -40,7 +40,7 @@ Derived from the problem statement, design spec, backend constraints, and README
 |---|---|---|---|
 | NFR-01 | Security | TLS and encryption at rest for production; field-level encryption for phone/financial IDs | **Planned** (Prompt 11) |
 | NFR-02 | Privacy | No PII in `PUBLIC_REDACTED` content; explicit consent + audit for irreversible actions | **Policy documented**; enforcement **Planned** |
-| NFR-03 | AuthZ | Users act only on own cases | **Partial** — list/get scoped to `STUB_USER_ID`, not real auth |
+| NFR-03 | AuthZ | Users act only on own cases | **Implemented** — list/get scoped to authenticated Supabase user; `STUB_USER_ID` only as local dev fallback |
 | NFR-04 | Usability | Voice-first, 44×44px targets, bilingual fonts, `prefers-reduced-motion` | **Specified**; a11y pass **Pending Validation** |
 | NFR-05 | Reliability | Job queue so STT/OCR/classification do not block HTTP | Queue **wired**; real jobs **Planned** |
 | NFR-06 | Maintainability | NestJS modules, Zod env validation, structured pino logs with request id | **Implemented** (scaffold) |

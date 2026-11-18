@@ -5,7 +5,7 @@ Future work is ordered by dependency and safety rather than by feature count.
 ## Near-term engineering
 
 - Integrate the prototype with the NestJS API.
-- Replace the stub actor with phone OTP and JWT authentication.
+- Replace the development SMS provider with a production adapter (MSG91 / Twilio Verify) after DLT and cost testing in India.
 - Complete bilingual locale handling and accessible content review.
 - Implement evidence upload, storage policy, and background job boundaries.
 - Add tests for authorization, transitions, audit records, and redaction.

@@ -29,7 +29,7 @@
 
 ## Current limitations
 
-The prototype uses demo data, the API uses a stub actor, and the client/API are not integrated. Voice, OCR, classification, portal filing, notifications, moderation, and deployment remain planned or pending validation.
+The prototype uses demo data, the API uses Supabase-authenticated case ownership (with a `STUB_USER_ID` local dev fallback), and the client/API are not integrated. Voice (Bland widget + Gemini TTS implemented; live vernacular ASR planned), OCR, portal filing, notifications, moderation, and deployment remain planned or pending validation.
 
 ## Expansion opportunities
 

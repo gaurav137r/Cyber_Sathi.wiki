@@ -69,7 +69,7 @@ A calm, government-adjacent UI (teal/mint design tokens) with:
 | My Cases | Complaint ID, tracking, status timeline | Prototype demo list **Implemented** (hard-coded) |
 | Defend | Anonymized community scam feed | Prototype demo cards **Implemented** (hard-coded) |
 | Profile | Language, permissions, privacy, logout | Prototype UI **Implemented** (demo identity) |
-| Backend cases API | Persistent case lifecycle | **Implemented** scaffold (stub user) |
+| Backend cases API | Persistent case lifecycle | **Implemented** scaffold (Supabase-authenticated) |
 | Agent pipeline | ASR, OCR, classification, filing, redaction, social | **Planned** (roadmap Stages 0–6) |
 
 ---

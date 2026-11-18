@@ -21,9 +21,10 @@ Versions are from `package.json`, `apps/api/package.json`, `README.md`, `.mise.t
 | Containers | Docker Compose V2; target Docker Engine 27.x (24+ OK) | Local orchestration | Implemented |
 | API image | `apps/api/Dockerfile` | Optional `compose:up:all` | Present |
 | Mobile production | React Native with Expo | Native mic, notifications, SecureStore | **Planned** |
-| ASR/TTS | Bhashini (recommended); Whisper fallback | Voice | **Planned** |
-| LLM | Claude or GPT via API, structured output | Classification / reports | **Planned** |
-| Auth (future) | JWT + passport; SMS OTP provider behind interface | Phone login | **Planned** |
+| ASR/TTS | Bland AI voice widget (AAVY voice) + Gemini TTS; Bhashini planned for live vernacular ASR | Voice | **Implemented (widget); live ASR Planned** |
+| LLM | OpenAI-compatible classifier (strict JSON Schema + Zod validation); Groq/Gemini configured | Classification / reports | **Implemented (classification); full pipeline Planned** |
+| Auth | Supabase Auth (phone OTP + JWT access/refresh tokens) | Phone login | **Implemented** |
+| SMS OTP provider | `ConsoleSmsProvider` in development; MSG91 / Twilio Verify candidates | Production adapter | **Planned** |
 | Orchestration at scale | Kubernetes | Explicitly deferred | Not used |
 | Hardware / IoT | — | Not part of this project | N/A |
 

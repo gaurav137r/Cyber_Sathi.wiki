@@ -2,7 +2,7 @@
 
 ## Current state
 
-The current user experience is a React/Vite browser prototype. A React Native and Expo client is the documented production direction, but it is not implemented or claimed as a released mobile app.
+The current user experience is a React/Vite browser prototype. An **Expo / React Native WebView shell** exists in `apps/mobile/App.tsx` that loads the Vite preview (`http://<host>:8443`), forwards microphone permission requests to Android, and provides a phone-number picker bridge. It is not a released native app and does not yet call the API.
 
 ## Intended responsibilities
 

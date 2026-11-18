@@ -10,7 +10,7 @@ No measured user, model, field, or SDG results are currently claimed. This page 
 | Dependency health | PostgreSQL, Redis, and MinIO health behavior | Implemented locally |
 | Prototype journey | Navigation, review gates, demo states, responsive behavior | Prototype validation pending |
 | Privacy | PII does not cross the public-redaction boundary | Redaction enforcement planned |
-| Classification | Category and destination suggestions are correct and explainable | Model not implemented |
+| Classification | Category and destination suggestions are correct and explainable | Implemented (LLM classifier endpoint); evaluation pending |
 | Usability | Language clarity, voice fallback, accessibility, task completion | Partner protocol pending |
 | Reliability | Queue behavior, retries, error states, and recovery | Real jobs pending |
 
@@ -40,5 +40,5 @@ No measured user, model, field, or SDG results are currently claimed. This page 
 ## Known issues and evidence gaps
 
 - No field-testing proof or partner feedback is recorded.
-- No real speech, OCR, classifier, filing integration, or notification path is available for evaluation.
+- No real speech transcription (live vernacular ASR), OCR, filing integration, or notification path is available for evaluation. (The LLM classifier endpoint is implemented and smoke-testable.)
 - Demo UI values must not be reported as measured outcomes.

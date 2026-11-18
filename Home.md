@@ -58,8 +58,9 @@ Cases + audit log (PostgreSQL / Prisma)
 Evidence files (MinIO/S3) — plumbing only
 Async jobs (Redis / BullMQ) — ping smoke job only
         ↓
-Planned agents: ASR/TTS, classification, evidence extraction,
-report compiler, guided filing, PII redaction, social publish
+Planned agents: ASR/TTS (live vernacular), evidence extraction,
+guided filing, PII redaction, social publish.
+Implemented agents: classification, report compiler.
 ```
 
 See the maintained diagrams and implementation boundaries in [System Architecture](System-Architecture).
@@ -88,7 +89,7 @@ See the maintained diagrams and implementation boundaries in [System Architectur
 | Database | PostgreSQL 16, Prisma 6 | Implemented |
 | Cache / queue | Redis 7, BullMQ | Implemented (ping job) |
 | Object storage | MinIO (S3 API) | Implemented (smoke presign) |
-| Auth | Stub `STUB_USER_ID` | Placeholder; Stage 4 planned |
+| Auth | Supabase Auth (phone OTP + JWT) | Implemented |
 | Mobile runtime | React Native + Expo | Planned |
 
 ---
